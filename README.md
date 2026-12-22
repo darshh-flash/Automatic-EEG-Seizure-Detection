@@ -1,5 +1,11 @@
 # Automatic Seizure Detection Using EEG Signals
 
+**[Launch the live EEG classifier](https://darshan-eeg-classifier.streamlit.app/)**
+
+Download [seizure.txt](./seizure.txt) or [non_seizure.txt](./non_seizure.txt) using GitHub’s **Download raw file** button. Upload the file in the app and select **Analyze EEG Signal**. If Streamlit is asleep, wake it and wait for the upload button.
+
+For educational use only. Use the sample signals and avoid uploading personal medical data.
+
 ## Overview
 A machine learning project that classifies EEG recordings
 into seizure and non-seizure categories.
